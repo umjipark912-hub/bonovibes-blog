@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://umjipark912-hub.github.io/bonovibes-blog/sitemap.xml
+Sitemap: https://bonovibes.com/sitemap.xml
