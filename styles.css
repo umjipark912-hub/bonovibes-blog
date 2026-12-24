@@ -333,8 +333,15 @@ header {
   margin-bottom: 8px;
 }
 
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
 table {
   width: 100%;
+  min-width: 480px;
   border-collapse: collapse;
   background: var(--surface);
   border: 1px solid var(--line);
