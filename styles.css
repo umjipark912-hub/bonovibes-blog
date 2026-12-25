@@ -295,6 +295,24 @@ header {
   border: 1px solid var(--line);
 }
 
+.article-photo {
+  margin: 26px 0 30px;
+}
+
+.article-photo img {
+  width: 100%;
+  border-radius: 14px;
+  display: block;
+  border: 1px solid var(--line);
+}
+
+.article-photo figcaption {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-top: 9px;
+  line-height: 1.5;
+}
+
 .article-wrap h2 {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.5rem;
